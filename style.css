@@ -1,0 +1,67 @@
+body {
+  background-color: blueviolet;
+}
+
+.form1 {
+  width: 350px;
+  height: 450px;
+  background-color: white;
+  margin-left: 750px;
+  margin-top: 190px;
+  border-radius: 5px;
+}
+
+#lbl1 {
+  font-size: 30px;
+  font-weight: bold;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin-left: 135px;
+  margin-top: 160px;
+  position: absolute;
+}
+
+#inp1 {
+  width: 258px;
+  height: 40px;
+  margin-top: 280px;
+  margin-left: 50px;
+  border-radius: 20px;
+  position: absolute;
+}
+
+#inp2 {
+  width: 258px;
+  height: 40px;
+  margin-top: 225px;
+  margin-left: 50px;
+  border-radius: 20px;
+  position: absolute;
+}
+
+#btn3 {
+  margin-left: 50px;
+  margin-top: 350px;
+  width: 275px;
+  height: 40px;
+  border-radius: 15px;
+  border: none;
+  background-color: aqua;
+  color: white;
+}
+
+#lbl2 {
+  margin-left: 80px;
+}
+#a2 {
+  text-decoration: none;
+  color: black;
+}
+
+#img1 {
+  width: 100px;
+  height: 100px;
+  margin-top: -380px;
+
+  margin-left: -150px;
+  position: absolute;
+}
